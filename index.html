@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotu Ram (H.R. Goyal Sir) | PGT Physics Faculty & Founder, IITian Physik</title>
+  <meta name="description" content="Official academic portfolio of Hotu Ram (H.R. Goyal Sir), IIT Patna M.Sc. Physics alumnus and Founder of IITian Physik. 5+ years teaching CBSE Class 11-12, JEE Main, and NEET-UG Physics with LaTeX/TikZ study guides and 1-on-1 mentorship." />
+  <meta name="author" content="Hotu Ram (H.R. Goyal Sir)" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / LinkedIn / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoturam.github.io/iitian-physik/" />
+  <meta property="og:site_name" content="IITian Physik — H.R. Goyal Sir" />
+  <meta property="og:title" content="Hotu Ram (H.R. Goyal Sir) | IIT Patna Physics Faculty & 1-on-1 Mentor" />
+  <meta property="og:description" content="CBSE Class 11-12, JEE Main & NEET-UG Physics Educator. Explore NCERT-verified LaTeX/TikZ study guides, 2D vector schematics, lecture demos, and Faculty CV." />
+  <meta property="og:image" content="https://hoturam.github.io/iitian-physik/assets/og-preview.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hotu Ram (H.R. Goyal Sir) | PGT Physics Faculty & IITian Physik" />
+  <meta name="twitter:description" content="IIT Patna M.Sc. Physics alumnus specializing in CBSE Class 11-12, JEE Main & NEET-UG Physics. View Faculty CV, LaTeX/TikZ test series, and mentorship programs." />
+  <meta name="twitter:image" content="https://hoturam.github.io/iitian-physik/assets/og-preview.png" />
+
+  <!-- Google Fonts: Inter (UI), Noto Serif (Academic Headings), Fira Code (Technical Specs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- KaTeX for Crisp Live Physics Equations -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body, {delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]});"></script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            oxford: {
+              50: '#f0f5fa',
+              100: '#dce7f3',
+              200: '#bfd3e9',
+              600: '#1d4ed8',
+              700: '#163b6e',
+              800: '#0f294a',
+              900: '#091b33',
+            },
+            slateInk: '#1e293b',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Noto Serif', 'Georgia', 'serif'],
+            mono: ['Fira Code', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle Coordinate-Grid Academic Background */
+    .physics-grid {
+      background-color: #f8fafc;
+      background-image:
+        linear-gradient(to right, rgba(15, 41, 74, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 41, 74, 0.045) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+
+    /* Prevent horizontal overflow on small screens */
+    html, body {
+      overflow-x: hidden;
+    }
+
+    /* Smooth KaTeX sizing */
+    .katex {
+      font-size: 1.02em;
+    }
+  </style>
+</head>
+<body class="bg-white text-slateInk font-sans antialiased selection:bg-oxford-100 selection:text-oxford-900">
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Mark -->
+        <a href="#top" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-lg bg-oxford-800 text-white flex items-center justify-center font-serif font-bold text-lg shadow-sm group-hover:bg-oxford-700 transition">
+            H
+          </div>
+          <div class="leading-tight">
+            <span class="block font-serif font-bold text-oxford-900 text-base tracking-tight">IITian Physik</span>
+            <span class="block text-xs text-slate-500 font-medium">Hotu Ram (H.R. Goyal Sir)</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#pathways" class="hover:text-oxford-800 transition">Services</a>
+          <a href="#credentials" class="hover:text-oxford-800 transition">Faculty CV</a>
+          <a href="#assets" class="hover:text-oxford-800 transition">Proof of Work</a>
+          <a href="#pedagogy" class="hover:text-oxford-800 transition">Syllabus &amp; Method</a>
+          <a href="#demos" class="hover:text-oxford-800 transition">Lecture Demos</a>
+          <a href="#contact" class="hover:text-oxford-800 transition">Contact</a>
+        </nav>
+
+        <!-- Desktop Action Buttons -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="assets/Hotu_Ram_Physics_CV.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-oxford-800 bg-oxford-50 border border-oxford-200 rounded-lg hover:bg-oxford-100 transition">
+            <i class="fa-solid fa-file-pdf text-oxford-700"></i>
+            Faculty CV
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-oxford-800 rounded-lg hover:bg-oxford-700 transition shadow-sm">
+            Inquire Now
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-2 shadow-lg">
+      <a href="#pathways" class="mobile-link block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">Services &amp; Pathways</a>
+      <a href="#credentials" class="mobile-link block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">Faculty CV &amp; Credentials</a>
+      <a href="#assets" class="mobile-link block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">Proof of Work (LaTeX &amp; Schematics)</a>
+      <a href="#pedagogy" class="mobile-link block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">Syllabus &amp; Pedagogy</a>
+      <a href="#demos" class="mobile-link block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">YouTube Lecture Demos</a>
+      <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-sm font-medium text-slate-700 hover:bg-slate-50">Contact &amp; Booking</a>
+      <div class="pt-2 flex flex-col gap-2 border-t border-slate-100">
+        <a href="assets/Hotu_Ram_Physics_CV.pdf" target="_blank" rel="noopener" class="w-full text-center px-4 py-2.5 text-sm font-semibold text-oxford-800 bg-oxford-50 border border-oxford-200 rounded-lg">
+          <i class="fa-solid fa-file-pdf mr-1.5"></i> Download Faculty CV (PDF)
+        </a>
+        <a href="#contact" class="mobile-link w-full text-center px-4 py-2.5 text-sm font-semibold text-white bg-oxford-800 rounded-lg">
+          Book Mentorship / Hiring Inquiry
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section id="top" class="physics-grid border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Column: Core Positioning & Dual CTAs -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-slate-200 shadow-xs text-xs font-medium text-oxford-800">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span>M.Sc. Physics (IIT Patna)</span>
+            <span class="text-slate-300">|</span>
+            <span>5+ Years CBSE / JEE / NEET Experience</span>
+          </div>
+
+          <div class="space-y-3">
+            <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-oxford-900 leading-tight tracking-tight">
+              Hotu Ram <span class="text-oxford-600">(H.R. Goyal Sir)</span>
+            </h1>
+            <p class="text-lg sm:text-xl font-medium text-slate-700">
+              PGT Physics Faculty, JEE/NEET Mentor &amp; Founder of <strong class="text-oxford-900">IITian Physik</strong>
+            </p>
+          </div>
+
+          <p class="text-base text-slate-600 leading-relaxed max-w-2xl">
+            Delivering NCERT-verified derivations, clean 2D vector schematics, and LaTeX/TikZ assessment systems for <strong>CBSE Class 11 &amp; 12 (English Medium), JEE Main, and NEET-UG</strong>. Based in Jaipur—available for institutional faculty roles across Jaipur, Sikar, Ajmer, Delhi NCR, and structured online/1-on-1 mentorship.
+          </p>
+
+          <!-- Dual-Audience CTA Group -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <!-- Recruiter / Principal CTA -->
+            <a href="assets/Hotu_Ram_Physics_CV.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-oxford-800 text-white font-semibold text-sm hover:bg-oxford-700 transition shadow-sm">
+              <i class="fa-solid fa-file-arrow-down"></i>
+              <span>Download Faculty CV (PDF)</span>
+            </a>
+            <!-- Student / Parent CTA -->
+            <a href="#contact" onclick="prefillInquiry('mentorship')" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-lg bg-white text-oxford-900 font-semibold text-sm border border-oxford-300 hover:bg-oxford-50 transition shadow-xs">
+              <i class="fa-solid fa-chalkboard-user text-oxford-600"></i>
+              <span>Book 1-on-1 Mentorship</span>
+            </a>
+          </div>
+
+          <!-- Quick Proof Metrics -->
+          <div class="grid grid-cols-3 gap-4 pt-5 border-t border-slate-200/80 max-w-xl">
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-oxford-900">5+ Yrs</p>
+              <p class="text-xs text-slate-500 mt-0.5">CBSE, JEE &amp; NEET</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-oxford-900">14 Ch.</p>
+              <p class="text-xs text-slate-500 mt-0.5">Class 12 Visual Guides</p>
+            </div>
+            <div>
+              <p class="font-serif text-xl sm:text-2xl font-bold text-oxford-900">LaTeX</p>
+              <p class="text-xs text-slate-500 mt-0.5">TikZ &amp; A4 Test Systems</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Verified Academic Dossier Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-md overflow-hidden">
+            <div class="bg-oxford-900 px-6 py-4 flex items-center justify-between text-white">
+              <div>
+                <p class="text-xs uppercase tracking-wider text-oxford-200 font-mono">Academic Dossier</p>
+                <p class="font-serif font-bold text-base mt-0.5">Verified STEM Credentials</p>
+              </div>
+              <span class="px-2.5 py-1 rounded bg-white/10 text-xs font-mono text-oxford-100">Jaipur, IN</span>
+            </div>
+
+            <div class="p-6 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-oxford-900">M.Sc. in Physics — IIT Patna</p>
+                  <p class="text-xs text-slate-500">Indian Institute of Technology Patna (2019–2021)</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-university"></i>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-oxford-900">B.Sc. (Hons.) Physics — University of Delhi</p>
+                  <p class="text-xs text-slate-500">Dyal Singh College, New Delhi (2014–2017)</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-9 h-9 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-school"></i>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-oxford-900">Jawahar Navodaya Vidyalaya (JNV)</p>
+                  <p class="text-xs text-slate-500">Residential CBSE Academic Foundation</p>
+                </div>
+              </div>
+
+              <!-- Live KaTeX Formula Strip -->
+              <div class="mt-4 pt-4 border-t border-slate-100 bg-slate-50 -mx-6 -mb-6 px-6 py-4">
+                <p class="text-[11px] font-mono uppercase tracking-wider text-slate-500 mb-2">Core Classroom Rigor (Live KaTeX)</p>
+                <div class="flex flex-wrap items-center justify-between gap-3 text-oxford-900 text-sm overflow-x-auto">
+                  <span>$\oint \vec{E}\cdot d\vec{A} = \dfrac{q_{\text{enc}}}{\varepsilon_0}$</span>
+                  <span class="text-slate-300">|</span>
+                  <span>$\dfrac{1}{f} = (\mu - 1)\!\left(\dfrac{1}{R_1}-\dfrac{1}{R_2}\right)$</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DUAL-AUDIENCE PATHWAYS ==================== -->
+  <section id="pathways" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <p class="text-xs font-mono font-medium uppercase tracking-wider text-oxford-600">Two Dedicated Tracks</p>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-oxford-900 mt-1">How We Can Work Together</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Card 1: Principals & Coaching Directors -->
+        <div class="rounded-xl border border-slate-200 p-6 sm:p-8 bg-slate-50/70 flex flex-col justify-between hover:border-oxford-300 transition">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-oxford-800 text-white text-xs font-semibold mb-4">
+              <i class="fa-solid fa-building-columns"></i>
+              <span>For Principals, Academic Directors &amp; Coaching Heads</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-oxford-900 mb-3">
+              PGT Physics &amp; JEE / NEET Institutional Faculty
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Ready-to-deploy Physics faculty with classroom experience across offline and hybrid batches, backed by an organized repository of print-ready LaTeX/TikZ test papers and chapter schedules.
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-oxford-600 mt-1 text-xs"></i>
+                <span><strong>Locations:</strong> Jaipur, Sikar, Ajmer, Delhi NCR &amp; Remote EdTech</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-oxford-600 mt-1 text-xs"></i>
+                <span><strong>Ready Assets:</strong> Graded CBSE/JEE/NEET unit tests &amp; syllabus trackers</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-oxford-600 mt-1 text-xs"></i>
+                <span><strong>Board Accountability:</strong> Step-marking focus &amp; error-analysis reporting</span>
+              </li>
+            </ul>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-4 border-t border-slate-200">
+            <a href="assets/Hotu_Ram_Physics_CV.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-oxford-800 text-white text-xs font-semibold hover:bg-oxford-700 transition">
+              <i class="fa-solid fa-file-pdf"></i> View Faculty CV
+            </a>
+            <a href="#contact" onclick="prefillInquiry('faculty')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white border border-slate-300 text-slate-800 text-xs font-semibold hover:bg-slate-100 transition">
+              Schedule Demo Lecture
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2: Students & Parents -->
+        <div class="rounded-xl border border-slate-200 p-6 sm:p-8 bg-white flex flex-col justify-between hover:border-oxford-300 transition shadow-xs">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-oxford-100 text-oxford-900 text-xs font-semibold mb-4">
+              <i class="fa-solid fa-user-graduate"></i>
+              <span>For Class 11–12, JEE Main &amp; NEET-UG Students &amp; Parents</span>
+            </div>
+            <h3 class="font-serif text-xl font-bold text-oxford-900 mb-3">
+              Structured 1-on-1 Physics Mentorship
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-5">
+              Personalized concept-to-exam preparation in Malviya Nagar, Jaipur and online—specifically engineered to remove numerical fear and build high-scoring board presentation.
+            </p>
+            <ul class="space-y-2.5 text-sm text-slate-700 mb-6">
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-oxford-600 mt-1 text-xs"></i>
+                <span><strong>Non-Calculus Bridge:</strong> Clear board &amp; NEET strategy for Biology-stream learners</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-oxford-600 mt-1 text-xs"></i>
+                <span><strong>Visual Clarity:</strong> 14-chapter visual study guides &amp; boxed formula sheets</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-check text-oxford-600 mt-1 text-xs"></i>
+                <span><strong>Weekly Diagnostics:</strong> Graded unit tests with line-by-line error analysis</span>
+              </li>
+            </ul>
+          </div>
+          <div class="flex flex-wrap gap-3 pt-4 border-t border-slate-200">
+            <a href="#contact" onclick="prefillInquiry('mentorship')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-oxford-600 text-white text-xs font-semibold hover:bg-oxford-700 transition">
+              <i class="fa-solid fa-calendar-check"></i> Request Trial Session
+            </a>
+            <a href="#assets" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-300 text-slate-800 text-xs font-semibold hover:bg-slate-100 transition">
+              Preview Study Material
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE & CREDENTIALS (FACULTY CV) ==================== -->
+  <section id="credentials" class="py-16 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-mono font-medium uppercase tracking-wider text-oxford-600">Faculty Profile</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-oxford-900 mt-1">Teaching Experience &amp; Academic Pedigree</h2>
+        </div>
+        <a href="assets/Hotu_Ram_Physics_CV.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm font-semibold text-oxford-700 hover:text-oxford-900">
+          <i class="fa-solid fa-download"></i> Full Printable Resume (PDF)
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Teaching Experience -->
+        <div class="lg:col-span-7 space-y-5">
+          <h3 class="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold">Classroom &amp; Mentorship Experience</h3>
+
+          <!-- Role 1 -->
+          <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-xs">
+            <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+              <div>
+                <h4 class="font-serif text-lg font-bold text-oxford-900">Physics Faculty</h4>
+                <p class="text-sm font-semibold text-oxford-600">Alpha Career Institute</p>
+              </div>
+              <span class="px-2.5 py-1 rounded bg-slate-100 text-slate-600 text-xs font-mono">Offline &amp; Hybrid Batches</span>
+            </div>
+            <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pl-5">
+              <li>Delivered full-syllabus Physics instruction for CBSE Class 11–12, JEE Main, and NEET-UG cohorts across classroom and hybrid formats.</li>
+              <li>Designed chapter-wise problem sheets, PYQ drills, and timed mock assessments aligned with latest NTA and CBSE marking schemes.</li>
+              <li>Conducted targeted doubt-resolution clinics to bridge mathematical gaps for Biology-stream NEET aspirants.</li>
+            </ul>
+          </div>
+
+          <!-- Role 2 -->
+          <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-xs">
+            <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+              <div>
+                <h4 class="font-serif text-lg font-bold text-oxford-900">Founder &amp; 1-on-1 Physics Mentor</h4>
+                <p class="text-sm font-semibold text-oxford-600">IITian Physik — Malviya Nagar, Jaipur</p>
+              </div>
+              <span class="px-2.5 py-1 rounded bg-emerald-50 text-emerald-800 text-xs font-mono">Active Practice</span>
+            </div>
+            <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc pl-5">
+              <li>Built a structured 1-on-1 board exam mentorship program with date-wise syllabus completion and revision roadmaps.</li>
+              <li>Authored a complete 14-chapter Class 12 visual study-guide series and custom LaTeX/TikZ A4 test papers with security watermarks.</li>
+              <li>Implemented post-test error-analysis logs diagnosing conceptual vs. calculation vs. step-marking losses for measurable score recovery.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Education & Core Competencies -->
+        <div class="lg:col-span-5 space-y-5">
+          <h3 class="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold">Education &amp; Technical Stack</h3>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-xs space-y-5">
+            <div class="border-l-2 border-oxford-800 pl-4">
+              <p class="text-xs font-mono text-slate-500">2019 – 2021</p>
+              <p class="font-semibold text-oxford-900 text-sm">M.Sc. in Physics</p>
+              <p class="text-xs text-slate-600">Indian Institute of Technology (IIT) Patna</p>
+            </div>
+
+            <div class="border-l-2 border-oxford-600 pl-4">
+              <p class="text-xs font-mono text-slate-500">2014 – 2017</p>
+              <p class="font-semibold text-oxford-900 text-sm">B.Sc. (Hons.) in Physics</p>
+              <p class="text-xs text-slate-600">Dyal Singh College, University of Delhi</p>
+            </div>
+
+            <div class="border-l-2 border-slate-300 pl-4">
+              <p class="text-xs font-mono text-slate-500">Schooling</p>
+              <p class="font-semibold text-oxford-900 text-sm">Jawahar Navodaya Vidyalaya (JNV) Alumnus</p>
+              <p class="text-xs text-slate-600">CBSE English-Medium Foundation</p>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100">
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500 mb-3">Academic Production Tools</p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-md bg-oxford-50 text-oxford-800 text-xs font-medium border border-oxford-100">LaTeX / Overleaf</span>
+                <span class="px-2.5 py-1 rounded-md bg-oxford-50 text-oxford-800 text-xs font-medium border border-oxford-100">TikZ 2D Vectors</span>
+                <span class="px-2.5 py-1 rounded-md bg-oxford-50 text-oxford-800 text-xs font-medium border border-oxford-100">CBSE Step-Marking</span>
+                <span class="px-2.5 py-1 rounded-md bg-oxford-50 text-oxford-800 text-xs font-medium border border-oxford-100">NTA JEE/NEET Patterns</span>
+                <span class="px-2.5 py-1 rounded-md bg-oxford-50 text-oxford-800 text-xs font-medium border border-oxford-100">Hybrid Teaching</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROOF OF WORK (SIGNATURE ASSETS) ==================== -->
+  <section id="assets" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <p class="text-xs font-mono font-medium uppercase tracking-wider text-oxford-600">Proof of Work</p>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-oxford-900 mt-1">Signature Teaching Assets &amp; Sample Downloads</h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Every worksheet, derivation guide, and test paper is authored in-house for print legibility, unambiguous vector geometry, and exam-hall recall.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Asset 1: LaTeX & TikZ Test Papers -->
+        <div class="rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center">
+                <i class="fa-solid fa-file-lines text-lg"></i>
+              </span>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-100 text-slate-600">A4 Print-Ready PDF</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-oxford-900 mb-2">LaTeX &amp; TikZ Unit Test Papers</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Zero-clutter A4 question papers with boxed mathematical formulas, clear section weightage (MCQs, Assertion-Reason, Case Study, 5-Mark Derivations), and custom anti-copying security watermarks.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500 font-mono">Sample: Electrostatics &amp; Current</span>
+            <a href="assets/sample-latex-test-paper.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-oxford-700 hover:text-oxford-900">
+              Download Sample PDF <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Asset 2: 2D Technical Vector Schematics (With Live Crisp SVG Sample) -->
+        <div class="rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center">
+                <i class="fa-solid fa-compass-drafting text-lg"></i>
+              </span>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-100 text-slate-600">2D Technical SVG / TikZ</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-oxford-900 mb-2">Clean 2D Technical Vector Schematics</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Engineered specifically in flat 2D projection so students never misread force angles, ray paths, or magnetic field directions during board derivations.
+            </p>
+
+            <!-- Inline 2D Physics Vector Schematic Preview -->
+            <div class="rounded-lg bg-slate-50 border border-slate-200 p-3 mb-4">
+              <svg viewBox="0 0 360 135" class="w-full h-auto" role="img" aria-label="2D Inclined Plane Free Body Diagram Schematic">
+                <defs>
+                  <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8" />
+                  </marker>
+                  <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+                  </marker>
+                </defs>
+                <!-- Inclined Plane -->
+                <polygon points="40,120 310,120 310,35" fill="#e2e8f0" stroke="#0f294a" stroke-width="1.5" />
+                <text x="88" y="114" font-family="Fira Code, monospace" font-size="11" fill="#0f294a">&theta;</text>
+                <!-- Block on Incline -->
+                <g transform="translate(195,71) rotate(-17.5)">
+                  <rect x="-22" y="-14" width="44" height="28" fill="#ffffff" stroke="#0f294a" stroke-width="1.5" />
+                  <text x="-5" y="4" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0f294a">m</text>
+                  <!-- Normal Force -->
+                  <line x1="0" y1="-14" x2="0" y2="-50" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrowBlue)" />
+                  <text x="6" y="-44" font-family="Fira Code, monospace" font-size="10" fill="#1d4ed8">N</text>
+                  <!-- mg sin theta -->
+                  <line x1="-22" y1="0" x2="-64" y2="0" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arrowRed)" />
+                  <text x="-88" y="-6" font-family="Fira Code, monospace" font-size="9.5" fill="#b91c1c">mg sin&theta;</text>
+                  <!-- mg cos theta -->
+                  <line x1="0" y1="14" x2="0" y2="48" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2" marker-end="url(#arrowRed)" />
+                  <text x="6" y="45" font-family="Fira Code, monospace" font-size="9.5" fill="#b91c1c">mg cos&theta;</text>
+                </g>
+                <text x="14" y="18" font-family="Fira Code, monospace" font-size="9.5" fill="#475569">FIG 1.1: Unambiguous 2D Vector Decomposition</text>
+              </svg>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500 font-mono">Zero-perspective angle clarity</span>
+            <a href="assets/sample-schematics-pack.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-oxford-700 hover:text-oxford-900">
+              View Schematic Pack <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Asset 3: 14-Chapter Class 12 Visual Series -->
+        <div class="rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center">
+                <i class="fa-solid fa-layer-group text-lg"></i>
+              </span>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-100 text-slate-600">14-Chapter Series</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-oxford-900 mb-2">Class 12 Visual Study Guides &amp; Formula Sheets</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Complete NCERT-verified chapter summaries covering all 14 Class 12 Physics chapters—combining boxed equations, SI unit tables, graph behavior, and high-frequency board derivations on high-contrast sheets.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500 font-mono">Sample: Transformers &amp; EM Waves</span>
+            <a href="assets/sample-visual-study-guide.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-oxford-700 hover:text-oxford-900">
+              Download Study Guide <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Asset 4: Error-Analysis & Syllabus Roadmap -->
+        <div class="rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:shadow-md transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="w-10 h-10 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center">
+                <i class="fa-solid fa-chart-line text-lg"></i>
+              </span>
+              <span class="text-xs font-mono px-2.5 py-1 rounded bg-slate-100 text-slate-600">Outcome Tracking</span>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-oxford-900 mb-2">Date-Wise Syllabus &amp; Error-Analysis System</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Structured lecture calendars paired with post-test audit rubrics that classify every lost mark into Conceptual Gap, Formula Recall, Unit Conversion, or CBSE Step-Marking omission.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs text-slate-500 font-mono">Transparent parent &amp; HOD tracking</span>
+            <a href="assets/sample-syllabus-roadmap.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-semibold text-oxford-700 hover:text-oxford-900">
+              View Sample Roadmap <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PEDAGOGY & 14-CHAPTER SYLLABUS ==================== -->
+  <section id="pedagogy" class="py-16 bg-slate-50 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <p class="text-xs font-mono font-medium uppercase tracking-wider text-oxford-600">Methodology</p>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-oxford-900 mt-1">3-Phase Exam Mastery &amp; Complete Class 12 Coverage</h2>
+      </div>
+
+      <!-- 3-Phase Workflow -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div class="bg-white rounded-xl border border-slate-200 p-6">
+          <span class="inline-block font-mono text-xs font-semibold text-oxford-600 bg-oxford-50 px-2.5 py-1 rounded mb-3">PHASE 01</span>
+          <h3 class="font-serif text-lg font-bold text-oxford-900 mb-2">NCERT-Verified Foundations</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Every derivation starts from physical intuition and 2D schematics. Dedicated non-calculus mathematical bridges ensure Biology-stream NEET students grasp vectors, graphs, and rate equations without friction.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-6">
+          <span class="inline-block font-mono text-xs font-semibold text-oxford-600 bg-oxford-50 px-2.5 py-1 rounded mb-3">PHASE 02</span>
+          <h3 class="font-serif text-lg font-bold text-oxford-900 mb-2">Graded Numericals &amp; PYQs</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Structured progression from NCERT in-text examples to CBSE 10-year PYQs, JEE Main single-concept traps, and NEET speed-accuracy drills using dimensional checks and elimination heuristics.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl border border-slate-200 p-6">
+          <span class="inline-block font-mono text-xs font-semibold text-oxford-600 bg-oxford-50 px-2.5 py-1 rounded mb-3">PHASE 03</span>
+          <h3 class="font-serif text-lg font-bold text-oxford-900 mb-2">Error-Analysis Test Series</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Timed A4 LaTeX unit tests followed by answer-sheet audits. Students maintain an Error Log so recurring mistakes in sign conventions, ray arrows, and SI units are eliminated before pre-boards.
+          </p>
+        </div>
+      </div>
+
+      <!-- 14-Chapter Class 12 Syllabus Grid -->
+      <div class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+          <h3 class="font-serif text-lg font-bold text-oxford-900">CBSE Class 12 Physics — 14-Chapter Visual &amp; Test Coverage</h3>
+          <span class="text-xs font-mono text-slate-500">NCERT Aligned • Board + JEE/NEET</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-sm">
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">01</span><span class="text-slate-700">Electric Charges &amp; Fields</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">02</span><span class="text-slate-700">Electrostatic Potential &amp; Capacitance</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">03</span><span class="text-slate-700">Current Electricity</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">04</span><span class="text-slate-700">Moving Charges &amp; Magnetism</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">05</span><span class="text-slate-700">Magnetism &amp; Matter</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">06</span><span class="text-slate-700">Electromagnetic Induction</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">07</span><span class="text-slate-700">Alternating Current &amp; Transformers</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">08</span><span class="text-slate-700">Electromagnetic Waves</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">09</span><span class="text-slate-700">Ray Optics &amp; Optical Instruments</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">10</span><span class="text-slate-700">Wave Optics</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">11</span><span class="text-slate-700">Dual Nature of Radiation &amp; Matter</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">12</span><span class="text-slate-700">Atoms</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">13</span><span class="text-slate-700">Nuclei</span></div>
+          <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100"><span class="font-mono text-xs text-oxford-600 font-semibold">14</span><span class="text-slate-700">Semiconductor Electronics</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== YOUTUBE LECTURE DEMOS ==================== -->
+  <section id="demos" class="py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-mono font-medium uppercase tracking-wider text-oxford-600">Teaching Clarity</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-oxford-900 mt-1">Lecture Demos — IITian Physik</h2>
+          <p class="text-sm text-slate-600 mt-2">
+            Evaluate pacing, board presentation, and conceptual explanation directly on YouTube.
+          </p>
+        </div>
+        <a href="https://www.youtube.com/@IITian-Physik" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-red-600 text-white text-xs font-semibold hover:bg-red-700 transition self-start sm:self-auto">
+          <i class="fa-brands fa-youtube text-sm"></i> Visit @IITian-Physik
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Demo Video Slot 1 -->
+        <div class="rounded-xl border border-slate-200 overflow-hidden bg-slate-50">
+          <div class="aspect-video bg-oxford-900 relative flex items-center justify-center">
+            <!-- Replace VIDEO_ID_1 with your actual YouTube Video ID -->
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/VIDEO_ID_1"
+              title="IITian Physik Lecture Demo 1"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-5">
+            <span class="text-xs font-mono text-oxford-600 font-medium">CBSE Class 12 • Derivation &amp; Concept</span>
+            <h3 class="font-serif text-base font-bold text-oxford-900 mt-1">Electrostatics &amp; Gauss's Law — Board Strategy</h3>
+            <p class="text-xs text-slate-600 mt-1.5">Step-by-step NCERT derivation with Gaussian surface selection rules and common exam pitfalls.</p>
+          </div>
+        </div>
+
+        <!-- Demo Video Slot 2 -->
+        <div class="rounded-xl border border-slate-200 overflow-hidden bg-slate-50">
+          <div class="aspect-video bg-oxford-900 relative flex items-center justify-center">
+            <!-- Replace VIDEO_ID_2 with your actual YouTube Video ID -->
+            <iframe
+              class="w-full h-full"
+              src="https://www.youtube.com/embed/VIDEO_ID_2"
+              title="IITian Physik Lecture Demo 2"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="p-5">
+            <span class="text-xs font-mono text-oxford-600 font-medium">JEE Main &amp; NEET-UG • Problem Solving</span>
+            <h3 class="font-serif text-base font-bold text-oxford-900 mt-1">Ray Optics &amp; Lens Combinations — Fast Numericals</h3>
+            <p class="text-xs text-slate-600 mt-1.5">Sign-convention mastery and 2D ray diagram shortcuts for error-free numerical accuracy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT & INQUIRY (WEB3FORMS) ==================== -->
+  <section id="contact" class="py-16 physics-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left Column: Direct Details & Availability -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <p class="text-xs font-mono font-medium uppercase tracking-wider text-oxford-600">Direct Inquiry</p>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-oxford-900 mt-1">Connect with H.R. Goyal Sir</h2>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Reach out for PGT Physics / Coaching Faculty hiring interviews, academic content collaboration, or Class 11–12 / JEE / NEET 1-on-1 mentorship.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-6 space-y-4 shadow-xs">
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-oxford-900">Base Location</p>
+                <p class="text-xs text-slate-600">Malviya Nagar, Jaipur, Rajasthan, India</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-oxford-900">Institutional Availability</p>
+                <p class="text-xs text-slate-600">Jaipur, Sikar, Ajmer, Delhi NCR &amp; Remote / Online EdTech</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-9 h-9 rounded-lg bg-oxford-50 text-oxford-800 flex items-center justify-center shrink-0">
+                <i class="fa-brands fa-youtube text-red-600"></i>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-oxford-900">YouTube Channel</p>
+                <a href="https://www.youtube.com/@IITian-Physik" target="_blank" rel="noopener" class="text-xs text-oxford-600 hover:underline">youtube.com/@IITian-Physik</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Strict Web3Forms Inquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h3 class="font-serif text-lg font-bold text-oxford-900 mb-1">Send a Direct Message</h3>
+            <p class="text-xs text-slate-500 mb-4">Select a quick-fill template below or write your custom inquiry.</p>
+
+            <!-- Quick-Fill Topic Chips (Populates message textarea without adding extra form fields) -->
+            <div class="flex flex-wrap gap-2 mb-5">
+              <button type="button" onclick="prefillInquiry('faculty')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-oxford-50 text-oxford-800 border border-oxford-200 hover:bg-oxford-100 transition">
+                + PGT / Coaching Faculty Role
+              </button>
+              <button type="button" onclick="prefillInquiry('mentorship')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-oxford-50 text-oxford-800 border border-oxford-200 hover:bg-oxford-100 transition">
+                + 1-on-1 Class 11/12 Mentorship
+              </button>
+              <button type="button" onclick="prefillInquiry('jee_neet')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-oxford-50 text-oxford-800 border border-oxford-200 hover:bg-oxford-100 transition">
+                + JEE Main / NEET-UG Physics
+              </button>
+            </div>
+
+            <!-- Strictly Compliant Web3Forms Form: ONLY access_key, name, email, message -->
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+              <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    placeholder="Principal / Parent / Student Name"
+                    class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-oxford-600 focus:border-oxford-600" />
+                </div>
+
+                <div>
+                  <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="you@institution.edu or email@domain.com"
+                    class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-oxford-600 focus:border-oxford-600" />
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold text-slate-700 mb-1.5">Message / Inquiry Details *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  placeholder="Share role details (institution, city, classes) or student details (class, board/exam target, preferred mode)..."
+                  class="w-full px-3.5 py-2.5 text-sm rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-oxford-600 focus:border-oxford-600 resize-y"></textarea>
+              </div>
+
+              <button
+                id="submitBtn"
+                type="submit"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-oxford-800 text-white text-sm font-semibold hover:bg-oxford-700 transition shadow-sm">
+                <i class="fa-solid fa-paper-plane text-xs"></i>
+                <span>Send Inquiry</span>
+              </button>
+
+              <!-- Form Status Feedback -->
+              <div id="formStatus" class="hidden text-sm rounded-lg px-4 py-3 font-medium"></div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-oxford-900 text-slate-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-serif font-bold text-white text-base">IITian Physik — Hotu Ram (H.R. Goyal Sir)</p>
+        <p class="text-xs text-slate-400 mt-1">M.Sc. Physics (IIT Patna) • B.Sc. (Hons.) Physics (DU) • Malviya Nagar, Jaipur</p>
+      </div>
+      <div class="flex items-center gap-4 text-xs">
+        <a href="assets/Hotu_Ram_Physics_CV.pdf" target="_blank" rel="noopener" class="hover:text-white transition">Faculty CV</a>
+        <span class="text-slate-600">|</span>
+        <a href="https://www.youtube.com/@IITian-Physik" target="_blank" rel="noopener" class="hover:text-white transition">YouTube</a>
+        <span class="text-slate-600">|</span>
+        <a href="#top" class="hover:text-white transition">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE SCRIPTS ==================== -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Quick-Fill Inquiry Templates (Populates message field only)
+    function prefillInquiry(type) {
+      const msgBox = document.getElementById('message');
+      const templates = {
+        faculty:
+          'Subject: PGT Physics / Coaching Faculty Opportunity\nInstitution Name: \nCity / Mode: \nClasses / Batches: \nPreferred Interview / Demo Slot: ',
+        mentorship:
+          'Subject: 1-on-1 Physics Mentorship Inquiry\nStudent Class & Board (CBSE Class 11/12): \nTarget Exam (Board / JEE Main / NEET-UG): \nPreferred Mode (Jaipur Offline / Online): \nCurrent Focus Areas: ',
+        jee_neet:
+          'Subject: JEE Main / NEET-UG Physics Preparation\nTarget Exam Year: \nCurrent Class / Dropper: \nPreferred Mode (1-on-1 / Small Batch): \nSpecific Chapters Needed: '
+      };
+      if (templates[type]) {
+        msgBox.value = templates[type];
+        msgBox.focus();
+      }
+    }
+
+    // Strict Web3Forms Submission Handler (FormData: access_key, name, email, message ONLY)
+    const contactForm = document.getElementById('contactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formStatus = document.getElementById('formStatus');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const originalBtnHTML = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin text-xs"></i><span>Sending...</span>';
+
+      formStatus.classList.add('hidden');
+
+      try {
+        const formData = new FormData(contactForm);
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          formStatus.textContent = 'Thank you. Your inquiry has been received—H.R. Goyal Sir will respond shortly.';
+          formStatus.className = 'text-sm rounded-lg px-4 py-3 font-medium bg-emerald-50 text-emerald-800 border border-emerald-200';
+          contactForm.reset();
+        } else {
+          throw new Error(result.message || 'Submission failed.');
+        }
+      } catch (err) {
+        formStatus.textContent = 'Unable to send right now. Please verify your Web3Forms access key or try again shortly.';
+        formStatus.className = 'text-sm rounded-lg px-4 py-3 font-medium bg-red-50 text-red-800 border border-red-200';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHTML;
+      }
+    });
+  </script>
+</body>
+</html>
